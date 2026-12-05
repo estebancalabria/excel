@@ -1,8 +1,6 @@
 # Laboratorio 0400: análisis de operaciones bancarias con Copilot en Excel
 
-**Track 1 — Copilot for Data Analysts**  
 **Duración sugerida:** 90–120 minutos  
-**Nivel de instrucciones:** inicial; no requiere saber Python ni escribir fórmulas.
 
 ## Objetivo
 
