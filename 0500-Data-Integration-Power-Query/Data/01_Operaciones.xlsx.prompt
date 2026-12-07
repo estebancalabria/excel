@@ -1,0 +1,110 @@
+Necesito que generes un archivo Excel descargable llamado
+01_Operaciones.xlsx para un laboratorio de capacitación
+corporativa sobre integración de datos con Microsoft Excel,
+Copilot y Power Query.
+
+CONTEXTO
+
+El escenario es un banco ficticio que necesita analizar
+sus operaciones, clientes y productos.
+
+Todos los datos deben ser completamente sintéticos.
+No utilices nombres, identificadores ni datos personales reales.
+
+ESTRUCTURA
+
+Creá una hoja llamada Operaciones.
+
+Generá una tabla Excel llamada tblOperaciones con exactamente
+800 filas de datos y estas columnas:
+
+1. OperationID
+2. OperationDate
+3. ClientID
+4. ProductID
+5. Branch
+6. OperationType
+7. AmountBOB
+8. Status
+9. Channel
+
+REGLAS DE GENERACIÓN
+
+OperationID:
+- Identificadores con formato OP-0001, OP-0002, etc.
+- Generá 799 identificadores únicos.
+- Incluí una operación duplicada exacta, de manera que
+  existan 800 filas pero 799 operaciones únicas.
+
+OperationDate:
+- Fechas distribuidas entre el 1 de enero y el
+  31 de diciembre de 2025.
+- Utilizá fechas reales de Excel, no textos.
+
+ClientID:
+- Identificadores entre C0001 y C0100.
+- Todas las referencias deben existir en el archivo
+  02_Clientes.xlsx.
+
+ProductID:
+- Identificadores entre P001 y P008.
+- Todas las referencias deben existir en el archivo
+  03_Productos.xlsx.
+
+Branch:
+- Utilizá sucursales de Bolivia:
+  La Paz, Santa Cruz, Cochabamba, Sucre y Tarija.
+- Introducí algunas inconsistencias intencionales:
+  mayúsculas, minúsculas y espacios adicionales.
+  Ejemplos: "LA PAZ", "La Paz ", "santa cruz".
+- No crees sucursales adicionales.
+
+OperationType:
+- Transferencia
+- Pago
+- Retiro
+- Depósito
+- Compra
+
+AmountBOB:
+- Importes positivos y numéricos.
+- Valores expresados en bolivianos.
+- Utilizá diferentes rangos de importes según el tipo
+  de operación.
+
+Status:
+- Completada
+- Pendiente
+- Rechazada
+- Revertida
+- Dejá algunos valores vacíos intencionalmente.
+
+Channel:
+- Digital
+- Sucursal
+- ATM
+
+CALIDAD DE LOS DATOS
+
+Introducí estos problemas controlados:
+
+1. Una fila duplicada exacta, conservando el mismo
+   OperationID y todos sus valores.
+2. Algunos estados vacíos.
+3. Diferencias de escritura en los nombres de sucursales.
+4. No introduzcas ClientID ni ProductID inexistentes.
+5. No introduzcas fechas o importes inválidos.
+
+IMPORTANTE
+
+- Generá exactamente 800 filas de datos.
+- No agregues filas de totales.
+- No agregues subtotales.
+- No incluyas explicaciones dentro de la tabla.
+- Aplicá formato de fecha a OperationDate.
+- Aplicá formato numérico a AmountBOB.
+- Convertí el rango en una tabla real de Excel.
+- Asigná el nombre tblOperaciones.
+- Mantené una estructura limpia y profesional.
+
+Entregame el archivo XLSX descargable.
