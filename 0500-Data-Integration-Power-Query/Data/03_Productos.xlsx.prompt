@@ -1,0 +1,46 @@
+Necesito que completes el archivo Excel que tengo abierto para un laboratorio de capacitación corporativa sobre integración de datos con Microsoft Excel, Copilot y Power Query.
+
+## CONTEXTO
+
+El archivo representa el catálogo de productos financieros de un banco ficticio de Bolivia.
+
+Todos los datos son sintéticos.
+
+## ESTRUCTURA
+
+Creá una hoja llamada **Productos**.
+
+Generá exactamente **8 registros** en una tabla de Excel llamada **tblProductos**.
+
+Columnas:
+- ProductID
+- ProductName
+- ProductCategory
+
+## PRODUCTOS
+
+Utilizá exactamente estos ocho productos:
+
+- P001 - Cuenta de Ahorro - Cuentas
+- P002 - Cuenta Corriente - Cuentas
+- P003 - Tarjeta de Crédito - Tarjetas
+- P004 - Tarjeta de Débito - Tarjetas
+- P005 - Préstamo Personal - Créditos
+- P006 - Crédito Hipotecario - Créditos
+- P007 - Depósito a Plazo Fijo - Inversiones
+- P008 - Fondo de Inversión - Inversiones
+
+## REGLAS
+
+- Trabajá directamente sobre el archivo abierto.
+- ProductID debe ser único.
+- No debe haber valores vacíos.
+- No agregues productos adicionales.
+- No modifiques los identificadores.
+- No agregues filas de totales ni subtotales.
+- No incluyas explicaciones dentro de la tabla.
+- Convertí el rango en una tabla real de Excel.
+- Asigná el nombre **tblProductos**.
+- Aplicá formato profesional.
+- No modifiques otras hojas existentes.
+- No crees un archivo nuevo.
