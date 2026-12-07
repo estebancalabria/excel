@@ -76,3 +76,47 @@
 - El desafío es pasar de experimentar con IA a incorporarla al trabajo cotidiano.
 
 ---
+
+# Key Concepts | Data Cleaning
+
+## 1. La calidad de los datos determina la calidad del análisis
+
+> **"La inteligencia artificial puede procesar millones de datos en segundos. Pero también puede equivocarse millones de veces más rápido."**
+
+- Garbage In, Garbage Out (GIGO).
+- La velocidad no garantiza la calidad.
+
+## 2. Dimensiones de calidad de datos
+
+> **"Un dato puede ser válido, estar completo y tener el formato correcto... y aun así ser falso."**
+
+- **Exactitud:** los datos representan correctamente la realidad.
+- **Completitud:** contienen la información necesaria.
+- **Consistencia:** mantienen criterios y formatos coherentes.
+- **Validez:** cumplen las reglas definidas.
+- **Unicidad:** no existen duplicados indebidos.
+
+## 3. Limpiar datos no significa modificar todo
+
+> **"El mayor riesgo no es encontrar datos incorrectos. Es corregir datos que en realidad eran correctos."**
+
+- Distinguir errores, anomalías y excepciones.
+- No inventar información ni eliminar registros sin evidencia.
+
+## 4. Metodología de Data Cleaning
+
+> **"La IA puede detectar inconsistencias. Pero las reglas que determinan qué es correcto pertenecen al negocio."**
+
+**Inspeccionar → Detectar → Definir reglas → Corregir → Validar.**
+
+- Copilot ejecuta o propone; el analista supervisa.
+
+## 5. De limpiar datos a construir procesos
+
+> **"Si tenemos que limpiar los mismos errores cada vez que recibimos un archivo, no resolvimos el problema: solamente repetimos el trabajo."**
+
+- Transformaciones reproducibles.
+- Trazabilidad y actualización.
+- Conexión con Power Query.
+
+--
