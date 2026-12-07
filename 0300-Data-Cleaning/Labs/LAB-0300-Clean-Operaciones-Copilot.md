@@ -160,6 +160,9 @@ reconocidos. No conviertas estados desconocidos en estados válidos:
 identificalos para revisión. Mostrá primero el resumen.
 ```
 
+> [!NOTE]
+> Responder : Aplicar los 50 cambios y ademas ponerme en otra hoja los registros que tengo que revisar manualmente
+
 ### Paso 4. Importes y fechas
 
 ```text
