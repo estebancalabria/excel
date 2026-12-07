@@ -47,7 +47,7 @@ El libro de práctica contiene la hoja **Operaciones**, la tabla **tblOperacione
 Abrí Copilot y enviá:
 
 ```text
-Analizá la calidad de la tabla tblOperaciones. Revisá:
+Analizá la calidad de la tabla. Revisá:
 OperationID duplicados, fechas inválidas o almacenadas como texto,
 ClientID y ProductID faltantes, sucursales inconsistentes,
 variantes de OperationType, importes no numéricos o negativos,
@@ -79,7 +79,7 @@ Antes de ejecutar, acordamos:
 ### Paso 1. Duplicados
 
 ```text
-En tblOperaciones identificá los OperationID repetidos.
+Identificá los OperationID repetidos.
 Compará todas las columnas de cada par. Si son filas
 exactamente iguales, proponé eliminar solo la copia extra.
 Si existen diferencias, no elimines nada y explicá el conflicto.
@@ -91,7 +91,7 @@ Revisá la propuesta y, si es correcta, pedile que la aplique.
 ### Paso 2. Categorías y textos
 
 ```text
-Normalizá Branch, OperationType y Channel en tblOperaciones:
+Normalizá Branch, OperationType y Channel:
 eliminá espacios iniciales y finales, espacios internos repetidos
 y diferencias de mayúsculas/minúsculas. Unificá únicamente
 variantes que representen claramente la misma categoría.
@@ -104,7 +104,7 @@ Revisá y aplicá únicamente los cambios justificados.
 ### Paso 3. Estados faltantes
 
 ```text
-Revisá Status en tblOperaciones. Para los valores vacíos,
+Revisá Status. Para los valores vacíos,
 utilizá la etiqueta "Sin informar" sin inferir el estado real.
 Normalizá diferencias de mayúsculas/minúsculas de estados
 reconocidos. No conviertas estados desconocidos en estados válidos:
@@ -114,7 +114,7 @@ identificalos para revisión. Mostrá primero el resumen.
 ### Paso 4. Importes y fechas
 
 ```text
-Revisá AmountBOB y OperationDate en tblOperaciones.
+Revisá AmountBOB y OperationDate en.
 Convertí importes inequívocos a números y fechas inequívocas
 a fechas reales de Excel. Para importes con formato boliviano,
 interpretá el punto como separador de miles y la coma como decimal.
@@ -131,7 +131,7 @@ Mostrá ejemplos y excepciones antes de aplicar cambios.
 Enviá:
 
 ```text
-Auditá tblOperaciones después de la limpieza, sin hacer
+Auditá después de la limpieza, sin hacer
 nuevos cambios. Informá:
 - total de filas y OperationID únicos;
 - identificadores duplicados pendientes;
