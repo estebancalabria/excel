@@ -32,7 +32,7 @@
 - **RAG:** utilizar información recuperada para fundamentar respuestas.
 - No todo uso de Copilot en Excel es técnicamente RAG.
 
-### 5. De productividad a nuevas capacidades
+### 5. Self-Service Analytics: De productividad a nuevas capacidades
 
 > **"El verdadero potencial de la IA no está solamente en hacer más rápido lo que ya hacemos, sino en poder hacer cosas que antes no podíamos."**
 
