@@ -17,70 +17,72 @@
 | 03:30–03:50 | 20 min | 6. Análisis de datos |
 | 03:50–04:00 | 10 min | 7. Cierre |
 
-## 1. Introducción y metodología con IA | 00:00–00:40
+## 1. Introducción y metodología con IA | 40 min
 
-- **00:00–00:05** Conexión con la audiencia.
-- **00:05–00:10** Importancia y vigencia de Excel.
-- **00:10–00:18** Cambio de paradigma: procedimientos → objetivos; ejecución → supervisión; productividad → capacidad analítica.
-- **00:18–00:25** Metodología con IA: **objetivo → contexto → instrucciones → iteración → validación**.
-- **00:25–00:30** Context Engineering. Relación conceptual con RAG, **sin afirmar que todo uso de Copilot en Excel sea RAG**.
-- **00:30–00:35** Objetivos del curso: Self-Service Analytics, autonomía, reutilización, controles y decisiones.
-- **00:35–00:40** Problema bancario: datos inconsistentes en Operaciones, tres archivos separados y necesidad de analizarlos conjuntamente.
+- **Conexión con la audiencia (5 min):** presentación y apertura.
+- **Importancia de Excel (5 min):** vigencia y relevancia en el análisis de datos.
+- **Cambio de paradigma (8 min):** procedimientos → objetivos; ejecución → supervisión; productividad → capacidad analítica.
+- **Metodología con IA (7 min):** objetivo → contexto → instrucciones → iteración → validación.
+- **Context Engineering y RAG (5 min):** importancia del contexto y relación conceptual con RAG, sin afirmar que todo uso de Copilot en Excel sea RAG.
+- **Objetivos del curso (5 min):** Self-Service Analytics, autonomía, reutilización, controles y decisiones.
+- **Problema de negocio (5 min):** datos inconsistentes en Operaciones, tres archivos separados y necesidad de analizarlos conjuntamente.
 
-## 2. Limpieza de Operaciones con Copilot | 00:40–01:10
+## 2. Limpieza de Operaciones con Copilot | 30 min
 
-- **00:40–00:45** Abrir `01_Operaciones_Sucias.xlsx`. Mostrar estructura y problemas visibles.
-- **00:45–00:52** Diagnóstico con Copilot: duplicados, faltantes, sucursales, estados, importes y fechas.
-- **00:52–01:02** Definir reglas y aplicar transformaciones seguras con Copilot. **No inventar datos ni eliminar registros sin criterio.**
-- **01:02–01:08** Comparar antes/después; validar correcciones y registrar excepciones pendientes.
-- **01:08–01:10** Guardar `01_Operaciones_Limpias.xlsx` para la integración.
+- **Introducción a Data Cleaning (3 min):** importancia de la calidad de datos para obtener resultados confiables.
+- **Dimensiones de calidad (2 min):** exactitud, completitud, consistencia, validez y unicidad.
+- **Problemas habituales (3 min):** duplicados, valores faltantes, formatos inconsistentes, fechas, importes y categorías.
+- **Metodología (2 min):** inspeccionar → detectar → definir reglas → corregir → validar.
+- **Laboratorio (15 min):** limpieza de `01_Operaciones_Sucias.xlsx` utilizando Copilot.
+- **Validación (3 min):** comparar antes/después e identificar excepciones que requieren revisión humana.
+- **Resultado (2 min):** guardar `01_Operaciones_Limpias.xlsx` para utilizarlo en Power Query.
 
-**Punto de control:** tabla `tblOperaciones` preparada, claves conservadas y problemas no resueltos identificados.
+**Punto de control:** tabla `tblOperaciones` preparada, claves conservadas y problemas pendientes identificados.
 
-## 3. Integración con Copilot y Power Query | 01:10–02:05
+## 3. Integración con Copilot y Power Query | 55 min
 
-- **01:10–01:15** Presentar tres fuentes: **Operaciones limpias, Clientes y Productos**. Identificar `ClientID` y `ProductID`.
-- **01:15–01:20** Ubicar brevemente Power Query en Excel, **sin enseñar toda la secuencia de menús**.
-- **01:20–01:45** Ejecutar el laboratorio ya probado, adaptando **solo la fuente de Operaciones** a la versión limpia. Copilot, consultas, combinaciones Left Outer y carga.
-- **01:45–01:55** Inspeccionar pasos, claves, tipos y relaciones. Validar filas y correspondencias; aclarar que las demás fuentes también requieren controles de calidad.
-- **01:55–02:05** Mostrar actualización y reutilización. Guardar la tabla consolidada para los siguientes bloques.
+- **Presentación de las fuentes (5 min):** Operaciones limpias, Clientes y Productos. Identificar `ClientID` y `ProductID`.
+- **Introducción a Power Query (5 min):** mostrar dónde se encuentra y explicar su función, sin desarrollar toda la secuencia de menús.
+- **Laboratorio de integración (25 min):** ejecutar el laboratorio ya probado utilizando Copilot, consultas de Power Query, combinaciones Left Outer y carga del resultado.
+- **Inspección y validación (10 min):** revisar pasos, claves, tipos de datos y relaciones. Comprobar filas y correspondencias. Aclarar que las demás fuentes también requieren controles de calidad.
+- **Reutilización y actualización (10 min):** explicar las consultas reutilizables, mostrar la actualización y guardar la tabla consolidada.
 
 **Punto de control:** tabla integrada disponible; se entiende qué hizo Copilot y cómo se verificó.
 
-## ☕ Break | 02:05–02:15
+## ☕ Break | 10 min
 
-**10 minutos.** Anunciar hora exacta de regreso.
+- Anunciar la hora exacta de regreso.
 
-## 4. Fórmulas con Copilot | 02:15–02:45
+## 4. Fórmulas con Copilot | 30 min
 
-- **02:15–02:20** Plantear preguntas de negocio que requieran cálculos.
-- **02:20–02:35** Pedir fórmulas en lenguaje natural: indicadores, condiciones y búsquedas/relaciones cuando correspondan.
-- **02:35–02:45** Explicar fórmulas, detectar errores y contrastar resultados.
+- **Problemas de negocio (5 min):** plantear preguntas que requieran cálculos e indicadores.
+- **Generación de fórmulas (15 min):** utilizar lenguaje natural para crear indicadores, operaciones condicionales y búsquedas o relaciones cuando correspondan.
+- **Explicación y validación (10 min):** comprender las fórmulas generadas, detectar errores y contrastar resultados.
 
 **Punto de control:** cálculos útiles, explicados y validados.
 
-## 5. Visualización y dashboard | 02:45–03:30
+## 5. Visualización y dashboard | 45 min
 
-- **02:45–02:55** Definir indicadores: cantidad, importe, evolución, productos, sucursales y estados.
-- **02:55–03:10** Crear resúmenes, tablas dinámicas y gráficos con ayuda de Copilot.
-- **03:10–03:25** Construir dashboard; agregar filtros o segmentaciones cuando el entorno lo permita.
-- **03:25–03:30** Comprobar que filtros y gráficos respondan correctamente.
+- **Definición de indicadores (10 min):** cantidad de operaciones, importes, evolución temporal, productos, sucursales y estados.
+- **Visualización con Copilot (15 min):** generar resúmenes, tablas dinámicas y gráficos.
+- **Construcción del dashboard (15 min):** organizar indicadores y visualizaciones. Incorporar filtros y segmentaciones cuando el entorno lo permita.
+- **Validación (5 min):** comprobar que los filtros, indicadores y gráficos respondan correctamente.
 
 **Punto de control:** dashboard navegable con indicadores consistentes.
 
-## 6. Análisis de datos con Copilot | 03:30–03:50
+## 6. Análisis de datos con Copilot | 20 min
 
-- **03:30–03:38** Preguntas exploratorias y comparativas por período, sucursal, producto y estado.
-- **03:38–03:45** Investigar patrones y posibles anomalías; revisar filtros, denominadores y supuestos.
-- **03:45–03:50** Formular conclusiones y recomendaciones basadas en evidencia.
+- **Análisis exploratorio y comparativo (8 min):** formular preguntas por período, sucursal, producto y estado.
+- **Patrones y anomalías (7 min):** investigar tendencias, valores atípicos y posibles problemas. Revisar filtros, denominadores y supuestos.
+- **Conclusiones y recomendaciones (5 min):** interpretar resultados y formular recomendaciones basadas en evidencia.
 
 **Punto de control:** al menos una conclusión sustentada en datos verificados.
 
-## 7. Cierre | 03:50–04:00
+## 7. Cierre | 10 min
 
-- Recapitular: **limpiar → integrar → calcular → visualizar → analizar**.
-- Volver al objetivo: menos tareas manuales, datos reutilizables, controles y autonomía analítica.
-- Aplicaciones al trabajo cotidiano, preguntas finales y materiales de GitHub.
+- **Recapitulación (3 min):** limpiar → integrar → calcular → visualizar → analizar.
+- **Aplicación al negocio (4 min):** menos tareas manuales, datos reutilizables, controles operativos y autonomía analítica.
+- **Preguntas y materiales (3 min):** consultas finales y referencia a los recursos disponibles en GitHub.
 
 ---
 
@@ -88,10 +90,4 @@
 
 - **Es un curso de IA:** primero expresar el objetivo a Copilot; mostrar menús solo para dar contexto o inspeccionar resultados.
 - **Metodología transversal:** aprovechar tiempos de procesamiento de Copilot para explicar contexto, instrucciones, iteración y validación, sin distraer durante pasos que requieren atención.
-- **No convertirlo en un curso de Power Query:** aprovechar el laboratorio ya probado y preservar tiempo para fórmulas, dashboard y análisis.
-- **Mismo caso:** limpiar Operaciones primero, luego integrar esa versión con Clientes y Productos.
-- **Validar siempre:** distinguir lo que Copilot propone de lo que Excel realmente ejecutó.
-- **No prometer funciones no verificadas:** adaptar la demostración al entorno y las licencias disponibles.
-- **Control del tiempo:** si hay demoras, reducir ejemplos adicionales, no omitir la validación ni el cierre.
-
-*Los tiempos son orientativos y se cuentan desde el inicio de la sesión.*
+- **No convertirlo en un curso de Power Query:** aprovechar el laboratorio ya probado y preservar tiempo para fórmulas, 
