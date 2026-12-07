@@ -20,7 +20,7 @@ Los objetivos están enumerados en `Objetivos.md`:
 - Fortalecer la calidad de los datos y la confiabilidad de los controles operativos.
 - Encontrar oportunidades para optimizar procesos de negocio y reducir tareas repetitivas que afectan a los clientes.
 
-El programa `Programas/Copilot-data-analys-la-paz.md` complementa esos objetivos con un temario fundacional: capacidades y limitaciones de Copilot, fórmulas, resúmenes, tablas dinámicas, gráficos, limpieza de datos, prompts y validación de resultados.
+El programa `Programas/Copilot-data-analys-la-paz.md` organiza la capacitación en ocho bloques: introducción y metodología con IA; limpieza; integración con Power Query; fórmulas; visualización y dashboards; análisis; y cierre. `Programas/clasroom-planning.md` distribuye esos bloques en una agenda de referencia para una jornada de formación e incluye recomendaciones al instructor. `Programas/Speech.md` contiene un discurso de apertura sobre la vigencia de Excel y el cambio hacia trabajar desde objetivos, supervisando soluciones de IA. `Key-concepts.md` reúne conceptos clave de Excel e IA, metodología, calidad de datos, limpieza y validación.
 
 ## 3. Estructura del repositorio
 
@@ -29,40 +29,54 @@ El programa `Programas/Copilot-data-analys-la-paz.md` complementa esos objetivos
 ├── README.md
 ├── RESUMEN-DEL-REPOSITORIO.md
 ├── Objetivos.md
+├── Key-concepts.md
 ├── Programas/
-│   └── Copilot-data-analys-la-paz.md
-├── 0100-Copilot-Formula-Visualization/
+│   ├── Copilot-data-analys-la-paz.md
+│   ├── Speech.md
+│   └── clasroom-planning.md
+├── 0100-Copilot-Formula/
 │   ├── Readme.md
+│   ├── Data/04_Datos_Integrados.xlsx
 │   └── Labs/
-│       └── LAB-0100-Copilot-Formula-Visualization.md
+│       ├── LAB-0100-Copilot-Formula-Visualization/Readme.md
+│       └── LAB-0200-Copilot-Formula/Readme.md
 ├── 0200-Data-Visualization/
 │   ├── Readme.md
 │   ├── Links.md
 │   ├── Excel-Data-Visualization.pdf
-│   └── Excel-Data-Visualization.pptx
+│   ├── Excel-Data-Visualization.pptx
+│   ├── Data/04_Datos_Integrados.xlsx
+│   └── LAB/Lab-100-Data-Visualization-Dashboard/Readme.md
 ├── 0300-Data-Cleaning/
 │   ├── Readme.md
 │   ├── Links.md
+│   ├── check-list.md
 │   ├── Excel-Data-Clieaning.pdf
 │   ├── Excel-Data-Clieaning.pptx
 │   ├── Data/
 │   │   ├── Readme.md
+│   │   ├── 01_Operaciones_Sucias.xlsx
 │   │   ├── messy-customers-1000.csv
 │   │   ├── messy-customers-1000.json
 │   │   ├── messy-customers-1000.sql
 │   │   └── messy-customers-1000.xlsx
 │   └── Labs/
-│       └── LAB-0100-Clean-Data.md
+│       ├── LAB-0100-Clean-Data.md
+│       └── LAB-0300-Clean-Operaciones-Copilot.md
 ├── 0400-Data-Analysis/
 │   ├── Readme.md
 │   ├── Excel-Data-Analytics.pdf
 │   ├── Excel-Data-Analytics.pptx
 │   ├── data/
-│   │   └── sample_transactions.csv
+│   │   ├── sample_transactions.csv
+│   │   └── 04_Datos_Integrados.xlsx
 │   └── Lab/
-│       └── LAB-0100-Data-Analysis.md
-└── 0500-Data-Integration-Power-Query/
+│       ├── LAB-0100-Data-Analysis/Readme.md
+│       └── LAB-0200-Operation-Analysis/Readme.md
+├── 0500-Data-Integration-Power-Query/
     ├── Readme.md
+    ├── Excel-0500-Data-Integration-Power-Query.pdf
+    ├── Excel-0500-Data-Integration-Power-Query.pptx
     ├── Data/
     │   ├── 01_Operaciones.xlsx
     │   ├── 01_Operaciones.xlsx.prompt
@@ -75,20 +89,31 @@ El programa `Programas/Copilot-data-analys-la-paz.md` complementa esos objetivos
         └── LAB-100-Copilot-Power-Query/
             ├── Readme.md
             └── Trobleshoot-Solution.md
+├── 0600-Skills/
+│   ├── Readme.md
+│   ├── Links.md
+│   ├── Excel-Skills.pdf
+│   ├── Excel-Skills.pptx
+│   ├── Samples/Skill.md
+│   └── Lab/LAB-0100-Create-Skill/Readme.md
+└── 0700-Metodologia/
+    ├── Readme.md
+    ├── Excel-Methodologia.pdf
+    └── Excel-Methodologia.pptx
 ```
 
 La mayor parte de los nombres de módulos y conceptos están en inglés; las explicaciones y los pasos de los laboratorios están principalmente en español. Algunos laboratorios usan voseo, por ejemplo, “seleccioná” y “hacé”.
 
 ## 4. Contenido por módulo
 
-### 0100 — Copilot, fórmulas y visualización
+### 0100 — Copilot y fórmulas
 
-**Guía:** `0100-Copilot-Formula-Visualization/Readme.md`
-**Laboratorio:** `0100-Copilot-Formula-Visualization/Labs/LAB-0100-Copilot-Formula-Visualization.md`
+**Guía:** `0100-Copilot-Formula/Readme.md`
+**Laboratorios:** `0100-Copilot-Formula/Labs/`
 
 La guía presenta Copilot Chat como asistente para convertir instrucciones en lenguaje natural en fórmulas, resúmenes y visualizaciones. Revisa fórmulas condicionales (`IF`, `SUMIF`, `AVERAGEIF`), funciones de texto (`CONCAT`, `LEFT`, `RIGHT`, `TRIM`) y funciones relacionadas con fechas (`DATEDIF`, `YEAR`, `WORKDAY`). También explica por qué conviene estructurar los datos en una tabla de Excel y comprobar las referencias y cálculos propuestos.
 
-El laboratorio de ventas conduce al participante por la creación de un libro, la carga de 12 operaciones para cuatro productos, cuatro regiones y tres trimestres, la conversión del rango en tabla y el cálculo de ingresos. Luego pide consultar los productos con mayores ingresos, crear una tabla dinámica y gráficos, comparar los trimestres, redactar un resumen ejecutivo y verificar los resultados.
+El primer laboratorio usa datos de ventas con 12 operaciones, cuatro productos, cuatro regiones y tres trimestres; enseña a calcular ingresos, analizar resultados, crear una tabla dinámica y gráficos y redactar un resumen ejecutivo. El segundo laboratorio trabaja sobre `04_Datos_Integrados.xlsx`, procedente del escenario bancario, y enseña a generar fórmulas condicionales, indicadores operativos, cálculos con múltiples criterios y fechas, aplicar formato condicional y explicar y validar fórmulas existentes. El módulo incluye una copia del libro integrado para ese trabajo.
 
 ### 0200 — Visualización de datos
 
@@ -96,9 +121,9 @@ El laboratorio de ventas conduce al participante por la creación de un libro, l
 **Referencia:** `0200-Data-Visualization/Links.md`
 **Presentaciones:** `Excel-Data-Visualization.pdf` y `Excel-Data-Visualization.pptx`
 
-La presentación de 50 diapositivas trata 20 tipos de gráficos de Excel, cómo elegirlos según la pregunta analítica, qué estructura de datos requieren y cómo pedirlos o ajustarlos con Copilot. Incluye ejemplos de prompts y una demostración práctica con un prompt principal y ajustes posteriores. `Links.md` remite a la documentación de Microsoft sobre tipos de gráficos en Office.
+La guía explica cómo elegir visualizaciones a partir de preguntas de negocio, crear gráficos y tablas dinámicas con Copilot, definir indicadores, construir dashboards e incorporar filtros y segmentaciones. También detalla límites de interactividad, como las conexiones entre tablas dinámicas y el comportamiento de fórmulas independientes. El laboratorio de dashboard usa el libro integrado para construir indicadores, gráficos mensuales, comparaciones por sucursal y distribución por estado, organizarlos en un dashboard y validar los filtros.
 
-El README de este módulo actualmente solo contiene el título; la presentación es el material más desarrollado de la sección.
+La presentación de 50 diapositivas trata 20 tipos de gráficos de Excel, cómo elegirlos según la pregunta analítica, qué estructura de datos requieren y cómo pedirlos o ajustarlos con Copilot. Incluye ejemplos de prompts y una demostración práctica. `Links.md` remite a la documentación de Microsoft sobre tipos de gráficos en Office. El módulo también incluye una copia de `04_Datos_Integrados.xlsx`.
 
 ### 0300 — Limpieza de datos
 
@@ -114,12 +139,14 @@ El laboratorio usa una tabla de 1.000 clientes con las columnas `customer_id`, `
 
 El dataset se distribuye en cuatro formatos: CSV, JSON, SQL y XLSX. Los archivos tabulares CSV y JSON contienen 1.000 registros; el README de la carpeta de datos solo incluye un título. `Links.md` incluye referencias externas relacionadas con datasets.
 
+El módulo incorpora además `01_Operaciones_Sucias.xlsx`, un checklist de limpieza y un laboratorio específico de operaciones bancarias antes de integrarlas con clientes y productos. El ejercicio simula problemas controlados en 800 filas: duplicado de `OP-0250`, 50 estados vacíos y uno desconocido, variaciones en sucursales, tipos y canales, importes como texto o sospechosos y fechas en texto, incluida una fecha imposible. El laboratorio separa cambios normalizables de excepciones que requieren revisión humana y pide mantener intactas las claves `ClientID` y `ProductID`.
+
 La presentación `Excel-Data-Clieaning.pdf/.pptx` contiene 21 diapositivas sobre la importancia de la limpieza, calidad de datos, metodología, problemas frecuentes, operaciones de Excel y buenas prácticas. El nombre `Clieaning` aparece con esa ortografía en los archivos existentes.
 
 ### 0400 — Análisis de datos
 
 **Guía:** `0400-Data-Analysis/Readme.md`
-**Laboratorio:** `0400-Data-Analysis/Lab/LAB-0100-Data-Analysis.md`
+**Laboratorios:** `0400-Data-Analysis/Lab/`
 **Datos:** `0400-Data-Analysis/data/sample_transactions.csv`
 
 La guía aborda análisis exploratorio (EDA), análisis comparativo y diagnóstico, tendencias, detección de anomalías y análisis de escenarios hipotéticos (*what-if*). Para comunicar conclusiones, diferencia hallazgo, evidencia, interpretación, limitaciones y siguiente acción. Advierte que una anomalía requiere contexto, que las tasas necesitan denominadores apropiados y que una asociación no demuestra causalidad.
@@ -128,7 +155,7 @@ El laboratorio analiza operaciones bancarias y guía al participante para import
 
 El CSV local contiene 2.000 filas de datos y estas diez columnas: `transaction_id`, `date`, `account_id`, `transaction_type`, `channel`, `amount`, `status`, `exception_reason`, `region` y `processing_time_mins`. El laboratorio también incluye una referencia a un CSV publicado en otro repositorio para descargar el ejercicio; conviene distinguir esa fuente enlazada del archivo local que se encuentra en este repositorio.
 
-La presentación `Excel-Data-Analytics.pdf/.pptx` tiene 18 diapositivas y resume el proceso desde la pregunta de negocio hasta la decisión, con foco en explorar, validar e interpretar datos con criterio analítico.
+Hay dos laboratorios: el primero se enfoca en el CSV de transacciones y escenarios de mejora operativa; el segundo analiza el libro bancario integrado por período, canal, sucursal, producto, estado y segmento. Practican exploración, comparación de indicadores, tendencias, detección de anomalías, preguntas de seguimiento y recomendaciones basadas en evidencia. La presentación `Excel-Data-Analytics.pdf/.pptx` tiene 18 diapositivas y resume el proceso desde la pregunta de negocio hasta la decisión.
 
 ### 0500 — Integración de datos con Power Query
 
@@ -151,13 +178,32 @@ El ejercicio propone importar las fuentes, revisar tipos y calidad, combinar las
 
 `04_Datos_Integrados.xlsx` es un libro de resultado y trabajo con hojas llamadas `tblOperacionesConsolidadas`, `Hoja1`, `Stg_Operaciones`, `Stg_Clientes`, `Stg_Productos` y `Operaciones_Consolidadas`. Las notas de solución describen tablas de staging y una consulta consolidada basada en ellas. También registran limitaciones del ejercicio: las fuentes se copiaron al libro, por lo que no se actualizan automáticamente desde los archivos originales; algunas fechas quedaron como texto en esas copias; persistieron inconsistencias descriptivas y valores `Status` vacíos. Las notas mencionan además un `OperationID` duplicado y explican que no debe eliminarse sin una regla de negocio.
 
+La presentación `Excel-0500-Data-Integration-Power-Query.pdf/.pptx` tiene 21 diapositivas y complementa la guía con el problema de los procesos manuales, ETL, consultas reutilizables, transformaciones, calidad de datos y recursos de Microsoft.
+
+### 0600 — Skills en Copilot para Excel
+
+**Guía:** `0600-Skills/Readme.md`
+**Laboratorio:** `0600-Skills/Lab/LAB-0100-Create-Skill/Readme.md`
+**Ejemplo reutilizable:** `0600-Skills/Samples/Skill.md`
+
+Este módulo explica qué son las Skills como procedimientos de instrucciones reutilizables para Copilot, sus variantes (integradas, personalizadas y de complementos), cómo invocarlas con `@` y qué disponibilidad depende del entorno de Microsoft 365. Aclara que el contenido interno de una Skill integrada no necesariamente es visible, mientras que una Skill personalizada se define en un `SKILL.md` que el usuario puede crear y revisar.
+
+El laboratorio enseña a construir una Skill personalizada llamada **Data Quality Check**, guardarla en OneDrive, cargarla en Copilot y validar que informe faltantes, duplicados, formatos y anomalías sin modificar ni eliminar los datos. El ejemplo exige diferenciar problemas confirmados de posibles, no asumir que un valor atípico es un error y explicar cuando algo no puede verificarse. La presentación `Excel-Skills.pdf/.pptx` tiene 13 diapositivas; `Links.md` enlaza documentación de Microsoft Support y Microsoft Learn.
+
+### 0700 — Metodología de trabajo con Copilot
+
+**Guía:** `0700-Metodologia/Readme.md`
+**Presentación:** `Excel-Methodologia.pdf` y `Excel-Methodologia.pptx`
+
+La guía presenta una metodología para resolver problemas mediante IA: definir el objetivo, aportar contexto, especificar datos y reglas, indicar el resultado esperado, iterar y validar. Contrasta tareas puntuales con procesos reutilizables y refuerza el rol del analista como supervisor de fuentes, relaciones, transformaciones, condiciones, resultados y supuestos. Introduce *Context Engineering* y su relación conceptual con RAG, distinguiendo ambos conceptos. La presentación tiene 14 diapositivas.
+
 ## 5. Inventario de materiales
 
 El repositorio contiene principalmente:
 
-- Archivos Markdown con objetivos, explicaciones, referencias, laboratorios y notas de resolución.
-- Tres pares de presentaciones PDF/PPTX: visualización, limpieza y análisis.
-- Cinco libros XLSX: cuatro vinculados a los ejercicios de limpieza e integración y un libro de clientes desordenados.
+- Archivos Markdown con objetivos, explicaciones, referencias, laboratorios, checklist, ejemplos de Skills, discurso de apertura, conceptos clave y agenda para instructores.
+- Seis pares de presentaciones PDF/PPTX: visualización, limpieza, análisis, Power Query, Skills y metodología.
+- Libros XLSX con datos desordenados de clientes y operaciones, tres fuentes del escenario bancario, un libro integrado y copias del libro integrado para los laboratorios de fórmulas, dashboard y análisis.
 - Dos archivos CSV: clientes para limpieza y transacciones para análisis.
 - Un archivo JSON y un archivo SQL del dataset de clientes.
 - Tres archivos `.prompt` asociados a la generación de las fuentes de Power Query.
@@ -176,8 +222,8 @@ Los materiales no incluyen una aplicación, un paquete de software ni una suite 
 
 ## 7. Observaciones sobre el estado de la documentación
 
-- El `README.md` de la raíz funciona como punto de entrada y enlaza este resumen.
-- `0200-Data-Visualization/Readme.md` y algunos README dentro de carpetas de datos contienen solo un título; para esos recursos, el contenido se encuentra principalmente en otros archivos del módulo.
+- El `README.md` de la raíz presenta el objetivo y la metodología general del curso, y enlaza este resumen detallado.
+- Algunos README dentro de carpetas de datos contienen solo un título; para esos recursos, el contenido se encuentra principalmente en otros archivos del módulo.
 - Los materiales alternan español e inglés en los títulos, términos técnicos, nombres de columnas y prompts.
 - Algunos nombres de archivo contienen errores ortográficos históricos, como `Excel-Data-Clieaning` y `Trobleshoot-Solution`; se conservan aquí para reflejar las rutas reales.
 - Los datasets de limpieza y análisis y los datos sintéticos del escenario bancario pertenecen a ejercicios distintos. No deben tratarse como una única fuente ni asumir que comparten entidades o reglas.
