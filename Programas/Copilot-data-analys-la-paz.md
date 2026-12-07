@@ -1,107 +1,86 @@
 ## **Programa – Copilot for Data Analysts (Foundational)**
 
-**1. Introducción: Excel y el nuevo paradigma de trabajo con IA**
+### **1. Introducción: Excel y el nuevo paradigma de trabajo con IA**
 
-La importancia de Excel en el análisis de datos actual.
+Comprender cómo la inteligencia artificial transforma nuestra manera de trabajar con Excel y analizar información.
 
-El cambio de paradigma: de ejecutar procedimientos a expresar objetivos.
+- La importancia de Excel en el análisis de datos actual.
+- El cambio de paradigma: de ejecutar procedimientos a expresar objetivos.
+- De la productividad individual al análisis de datos de autoservicio (Self-Service Analytics).
+- El nuevo rol del analista y la importancia del criterio profesional.
+- Capacidades y limitaciones de Microsoft 365 Copilot en Excel.
 
-De la productividad individual al análisis de datos de autoservicio (Self-Service Analytics).
+### **2. Metodología de trabajo con Copilot**
 
-El nuevo rol del analista y la importancia del criterio profesional.
+Aprender a interactuar con la inteligencia artificial mediante instrucciones efectivas, contexto y validación de resultados.
 
-Capacidades y limitaciones de Microsoft 365 Copilot en Excel.
+- Cómo interactuar con Copilot mediante lenguaje natural.
+- Prompting Fundamentals: objetivos, contexto e instrucciones.
+- Context Engineering y su relación conceptual con RAG.
+- Iteración y refinamiento de instrucciones.
+- Supervisión y validación de los resultados generados por IA.
 
-**2. Metodología de trabajo con Copilot**
+### **3. Limpieza y preparación de datos**
 
-Cómo interactuar con Copilot mediante lenguaje natural.
+Utilizar Copilot para identificar y corregir inconsistencias, mejorando la calidad de los datos antes de analizarlos.
 
-Prompting Fundamentals: objetivos, contexto e instrucciones.
+- Identificar registros duplicados.
+- Detectar valores faltantes e inconsistencias.
+- Normalizar categorías y formatos.
+- Corregir y transformar datos utilizando Copilot.
+- Aplicar criterios de calidad y controles operativos.
+- Validar la consistencia de los datos procesados.
 
-Context Engineering y su relación conceptual con RAG.
+### **4. Integración de datos con Copilot y Power Query**
 
-Iteración y refinamiento de instrucciones.
+Integrar información de múltiples fuentes para construir conjuntos de datos reutilizables y actualizables.
 
-Supervisión y validación de los resultados generados por IA.
+- Introducción a Power Query y fundamentos de ingeniería de datos.
+- Integración de información de múltiples archivos de Excel.
+- Utilización de Copilot para generar consultas y transformaciones.
+- Combinación de tablas mediante identificadores relacionados.
+- Construcción de conjuntos de datos reutilizables y actualizables.
+- Inspección y validación de las transformaciones realizadas.
 
-**3. Integración de datos con Copilot y Power Query**
+### **5. Generación de fórmulas con Copilot**
 
-Introducción a Power Query y fundamentos de ingeniería de datos.
+Crear, comprender y validar fórmulas mediante lenguaje natural para resolver problemas de análisis de datos.
 
-Integración de información de múltiples archivos de Excel.
+- Generar fórmulas a partir de instrucciones en lenguaje natural.
+- Crear cálculos e indicadores de negocio.
+- Realizar operaciones condicionales.
+- Recuperar y relacionar información de diferentes tablas.
+- Explicar fórmulas existentes.
+- Detectar y corregir errores.
+- Validar los resultados generados.
 
-Utilización de Copilot para generar consultas y transformaciones.
+### **6. Visualización de datos y construcción de dashboards**
 
-Combinación de tablas mediante identificadores relacionados.
+Transformar datos en indicadores y visualizaciones interactivas que faciliten su interpretación.
 
-Construcción de conjuntos de datos reutilizables y actualizables.
+- Resumir información y obtener indicadores relevantes.
+- Crear tablas dinámicas para agrupar y resumir datos.
+- Generar gráficos mediante Copilot.
+- Comparar resultados por producto, sucursal y período.
+- Construir dashboards interactivos.
+- Incorporar filtros y segmentaciones para explorar información.
 
-Inspección y validación de las transformaciones realizadas.
+### **7. Análisis de datos con Copilot**
 
-**4. Generación de fórmulas con Copilot**
+Explorar información, identificar patrones y generar conclusiones que contribuyan a la toma de decisiones.
 
-Generar fórmulas a partir de instrucciones en lenguaje natural.
+- Formular preguntas de negocio utilizando lenguaje natural.
+- Realizar análisis exploratorio y comparativo.
+- Identificar tendencias, patrones y valores atípicos.
+- Analizar indicadores operativos y de negocio.
+- Interpretar resultados y validar conclusiones.
+- Generar recomendaciones basadas en evidencia.
 
-Crear cálculos e indicadores de negocio.
+### **8. Cierre: hacia una nueva manera de trabajar con datos**
 
-Realizar operaciones condicionales.
+Reflexionar sobre cómo incorporar la inteligencia artificial para desarrollar procesos más eficientes y nuevas capacidades analíticas.
 
-Recuperar y relacionar información de diferentes tablas.
-
-Explicar fórmulas existentes.
-
-Detectar y corregir errores.
-
-Validar los resultados generados.
-
-**5. Limpieza y preparación de datos**
-
-Identificar registros duplicados.
-
-Detectar valores faltantes e inconsistencias.
-
-Normalizar categorías y formatos.
-
-Corregir y transformar datos utilizando Copilot.
-
-Aplicar criterios de calidad y controles operativos.
-
-Validar la consistencia de los datos procesados.
-
-**6. Visualización de datos y construcción de dashboards**
-
-Resumir información y obtener indicadores relevantes.
-
-Crear tablas dinámicas para agrupar y resumir datos.
-
-Generar gráficos mediante Copilot.
-
-Comparar resultados por producto, sucursal y período.
-
-Construir dashboards interactivos.
-
-Incorporar filtros y segmentaciones para explorar información.
-
-**7. Análisis de datos con Copilot**
-
-Formular preguntas de negocio utilizando lenguaje natural.
-
-Realizar análisis exploratorio y comparativo.
-
-Identificar tendencias, patrones y valores atípicos.
-
-Analizar indicadores operativos y de negocio.
-
-Interpretar resultados y validar conclusiones.
-
-Generar recomendaciones basadas en evidencia.
-
-**8. Cierre: hacia una nueva manera de trabajar con datos**
-
-De las tareas manuales a los procesos reutilizables.
-
-De la manipulación de información a la toma de decisiones.
-
-Oportunidades para incorporar IA en los procesos cotidianos.
-
-El impacto de la adopción de IA en la autonomía, la eficiencia y la competitividad.
+- De las tareas manuales a los procesos reutilizables.
+- De la manipulación de información a la toma de decisiones.
+- Oportunidades para incorporar IA en los procesos cotidianos.
+- El impacto de la adopción de IA en la autonomía, la eficiencia y la competitividad.
