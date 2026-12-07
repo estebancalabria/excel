@@ -1,49 +1,107 @@
 ## **Programa – Copilot for Data Analysts (Foundational)**
 
-**1. Introducción a Copilot en Excel**
+**1. Introducción: Excel y el nuevo paradigma de trabajo con IA**
 
-- Capacidades y limitaciones de Copilot en Excel.
-- Cómo interactuar con Copilot Chat.
-- Ejemplos de aplicación en tareas de análisis de datos.
+La importancia de Excel en el análisis de datos actual.
 
-**2. Generación de fórmulas con Copilot**
+El cambio de paradigma: de ejecutar procedimientos a expresar objetivos.
 
-- Generar fórmulas a partir de instrucciones en lenguaje natural.
-- Crear cálculos y operaciones condicionales.
-- Recuperar información de otras tablas.
-- Explicar fórmulas existentes.
-- Detectar y corregir errores.
-- Validar los resultados generados.
+De la productividad individual al análisis de datos de autoservicio (Self-Service Analytics).
 
-**3. Resumen y visualización de datos**
+El nuevo rol del analista y la importancia del criterio profesional.
 
-- Resumir información y obtener indicadores relevantes.
-- Crear tablas dinámicas para agrupar y resumir datos.
-- Generar gráficos dinámicos.
-- Crear visualizaciones con gráficos de barras y líneas.
-- Comparar resultados por región, categoría y período.
-- Identificar tendencias y patrones.
+Capacidades y limitaciones de Microsoft 365 Copilot en Excel.
 
-**4. Laboratorio práctico: Análisis de ventas con Copilot en Excel**
+**2. Metodología de trabajo con Copilot**
 
-En este laboratorio aprenderemos a utilizar Copilot Chat en Excel para cargar y analizar datos de ventas, generar fórmulas mediante lenguaje natural, crear tablas dinámicas y gráficos, e identificar los productos con mayores ingresos y el desempeño de la empresa por trimestre.
+Cómo interactuar con Copilot mediante lenguaje natural.
+
+Prompting Fundamentals: objetivos, contexto e instrucciones.
+
+Context Engineering y su relación conceptual con RAG.
+
+Iteración y refinamiento de instrucciones.
+
+Supervisión y validación de los resultados generados por IA.
+
+**3. Integración de datos con Copilot y Power Query**
+
+Introducción a Power Query y fundamentos de ingeniería de datos.
+
+Integración de información de múltiples archivos de Excel.
+
+Utilización de Copilot para generar consultas y transformaciones.
+
+Combinación de tablas mediante identificadores relacionados.
+
+Construcción de conjuntos de datos reutilizables y actualizables.
+
+Inspección y validación de las transformaciones realizadas.
+
+**4. Generación de fórmulas con Copilot**
+
+Generar fórmulas a partir de instrucciones en lenguaje natural.
+
+Crear cálculos e indicadores de negocio.
+
+Realizar operaciones condicionales.
+
+Recuperar y relacionar información de diferentes tablas.
+
+Explicar fórmulas existentes.
+
+Detectar y corregir errores.
+
+Validar los resultados generados.
 
 **5. Limpieza y preparación de datos**
 
-- Identificar registros duplicados.
-- Detectar valores faltantes e inconsistencias.
-- Normalizar categorías y formatos.
-- Corregir y transformar datos.
-- Validar la calidad de los datos procesados.
+Identificar registros duplicados.
 
-**6. Prompting Fundamentals y buenas prácticas**
+Detectar valores faltantes e inconsistencias.
 
-- Estructurar instrucciones efectivas para tareas de análisis.
-- Proporcionar contexto y definir objetivos.
-- Especificar condiciones y formatos de salida.
-- Refinar prompts mediante preguntas de seguimiento.
-- Validar las respuestas generadas por Copilot.
+Normalizar categorías y formatos.
 
-**Una consideración:** mantendría el laboratorio antes de limpieza solamente si el dataset de ventas ya viene preparado. Si querés enseñar limpieza con un dataset problemático, conviene que ese bloque tenga su propio ejercicio. No mezclaría ambas cosas artificialmente.
+Corregir y transformar datos utilizando Copilot.
 
-Y tampoco asignaría tiempos a cada módulo en el programa publicado: dejaría la duración total de cuatro horas.
+Aplicar criterios de calidad y controles operativos.
+
+Validar la consistencia de los datos procesados.
+
+**6. Visualización de datos y construcción de dashboards**
+
+Resumir información y obtener indicadores relevantes.
+
+Crear tablas dinámicas para agrupar y resumir datos.
+
+Generar gráficos mediante Copilot.
+
+Comparar resultados por producto, sucursal y período.
+
+Construir dashboards interactivos.
+
+Incorporar filtros y segmentaciones para explorar información.
+
+**7. Análisis de datos con Copilot**
+
+Formular preguntas de negocio utilizando lenguaje natural.
+
+Realizar análisis exploratorio y comparativo.
+
+Identificar tendencias, patrones y valores atípicos.
+
+Analizar indicadores operativos y de negocio.
+
+Interpretar resultados y validar conclusiones.
+
+Generar recomendaciones basadas en evidencia.
+
+**8. Cierre: hacia una nueva manera de trabajar con datos**
+
+De las tareas manuales a los procesos reutilizables.
+
+De la manipulación de información a la toma de decisiones.
+
+Oportunidades para incorporar IA en los procesos cotidianos.
+
+El impacto de la adopción de IA en la autonomía, la eficiencia y la competitividad.
