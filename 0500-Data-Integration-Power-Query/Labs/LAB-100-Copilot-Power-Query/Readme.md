@@ -217,9 +217,6 @@ En el libro `04_Datos_Integrados.xlsx`:
 
 Si no aparece en el menú, probá describir directamente la tarea en el panel de Copilot. La disponibilidad de las experiencias puede depender de la cuenta y de la implementación de Microsoft 365.
 
-> [!NOTE]
-> Importante: Si Copilot solicita autorización para acceder a los archivos o ejecutar las operaciones, revisá la solicitud y autorizala si corresponde. Si una operación queda pendiente o bloqueada, guardá el libro, cerralo y volvé a abrirlo antes de reintentar. No modifiques los permisos de OneDrive ni la configuración de privacidad de los orígenes sin identificar primero la causa del problema.
-
 ### Paso 2. Describir el resultado esperado
 
 Nuestro objetivo no es copiar los datos de tres archivos en una misma hoja.
@@ -313,10 +310,7 @@ encontraste y qué transformaciones proponés.
 
 Revisá las propuestas. No aceptes automáticamente una limpieza que pueda eliminar información válida.
 
-> [!NOTE]
-> Importante: Copilot presentará las transformaciones propuestas antes de ejecutarlas. Revisá los hallazgos y las modificaciones sugeridas. En este ejercicio, verificá especialmente que los duplicados sean idénticos en todos sus campos y que la normalización de textos conserve el significado original. Aplicá los cambios una vez revisados.
-
-### Paso 4. Generar la tabla consolidada
+### Paso 4. Verificar el resultado de la integración
 
 Cuando las transformaciones estén definidas, solicitá:
 
@@ -357,72 +351,29 @@ Al finalizar, indicame:
 
 ## 7. Inspeccionar el trabajo realizado por Copilot
 
-No queremos que Copilot sea una caja negra.
+Copilot construyó el proceso de integración, pero eso no significa que debamos aceptar el resultado sin revisarlo.
 
-Una vez construido el proceso, vamos a inspeccionar el resultado.
+Vamos a inspeccionar brevemente cómo resolvió el problema.
 
-### Paso 1. Abrir las consultas
+### Paso 1. Revisar el proceso
 
-En Excel, buscá el panel de consultas y conexiones o la opción correspondiente para abrir el Editor de Power Query.
+Abrí el Editor de Power Query e identificá las fuentes de datos utilizadas, las consultas disponibles y los pasos de transformación.
 
-Identificá:
+La organización puede variar según cómo Copilot haya resuelto la conexión y la integración de los archivos.
 
-- Las consultas de origen.
-- Las consultas de transformación.
-- La consulta final.
-- Los pasos aplicados.
+### Paso 2. Comprender las transformaciones
 
-### Paso 2. Revisar las combinaciones
+Verificá que las operaciones se hayan relacionado con clientes mediante `ClientID` y con productos mediante `ProductID`, utilizando combinaciones externas izquierdas (*Left Outer*).
 
-Comprobá que se utilizaron las columnas correctas:
+Identificá las principales transformaciones realizadas: limpieza de textos, eliminación de duplicados, tratamiento de valores faltantes y corrección de tipos de datos.
 
-- ClientID para relacionar operaciones y clientes.
-- ProductID para relacionar operaciones y productos.
+### Paso 3. Validar el resultado
 
-Verificá que las combinaciones sean externas izquierdas.
+Revisá que la tabla consolidada contenga las columnas solicitadas, que no haya operaciones sin correspondencia con clientes o productos y que los tipos de datos sean correctos.
 
-### Paso 3. Revisar las transformaciones
+**Idea clave:** Copilot nos ayuda a construir el proceso, pero necesitamos comprender qué hizo y validar que el resultado sea correcto.
 
-Identificá algunos de los pasos realizados:
-
-- Cambio de tipos de datos.
-- Normalización de textos.
-- Tratamiento de duplicados.
-- Tratamiento de valores faltantes.
-- Expansión de las columnas relacionadas.
-
-### Paso 4. Comprender la diferencia
-
-Copilot nos ayudó a construir el proceso, pero Power Query sigue siendo el mecanismo que realiza las transformaciones.
-
-Podemos inspeccionar los pasos, modificarlos y volver a ejecutar la consulta.
-
-La IA nos ayuda a expresar el objetivo y construir la solución. La herramienta permite materializar y mantener el proceso.
-
-## 8. Validación del resultado
-
-Antes de utilizar la tabla consolidada, tenemos que verificar que sea correcta.
-
-Utilizaremos los siguientes controles:
-
-| Control | Resultado esperado |
-|---|---|
-| Operaciones originales | 800 registros |
-| Operaciones duplicadas exactas | 1 registro duplicado |
-| Operaciones después de la limpieza | 799 registros |
-| Clientes | 100 registros |
-| Productos | 8 registros |
-| Operaciones sin cliente relacionado | 0 |
-| Operaciones sin producto relacionado | 0 |
-| Estados vacíos | Reemplazados por "Sin informar" |
-
-Los resultados deben comprobarse contra los archivos originales y las reglas definidas.
-
-También verificaremos que las operaciones no se hayan multiplicado durante las combinaciones.
-
-Si el resultado difiere de lo esperado, debemos investigar la causa antes de continuar.
-
-## 9. Resultado del laboratorio
+## 8. Resultado del laboratorio
 
 Al finalizar tendremos:
 
