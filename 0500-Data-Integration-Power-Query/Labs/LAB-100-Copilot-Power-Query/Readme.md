@@ -217,6 +217,9 @@ En el libro `04_Datos_Integrados.xlsx`:
 
 Si no aparece en el menú, probá describir directamente la tarea en el panel de Copilot. La disponibilidad de las experiencias puede depender de la cuenta y de la implementación de Microsoft 365.
 
+> [!NOTE]
+> Importante: Si Copilot solicita autorización para acceder a los archivos o ejecutar las operaciones, revisá la solicitud y autorizala si corresponde. Si una operación queda pendiente o bloqueada, guardá el libro, cerralo y volvé a abrirlo antes de reintentar. No modifiques los permisos de OneDrive ni la configuración de privacidad de los orígenes sin identificar primero la causa del problema.
+
 ### Paso 2. Describir el resultado esperado
 
 Nuestro objetivo no es copiar los datos de tres archivos en una misma hoja.
@@ -309,6 +312,9 @@ encontraste y qué transformaciones proponés.
 ```
 
 Revisá las propuestas. No aceptes automáticamente una limpieza que pueda eliminar información válida.
+
+> [!NOTE]
+> Importante: Copilot presentará las transformaciones propuestas antes de ejecutarlas. Revisá los hallazgos y las modificaciones sugeridas. En este ejercicio, verificá especialmente que los duplicados sean idénticos en todos sus campos y que la normalización de textos conserve el significado original. Aplicá los cambios una vez revisados.
 
 ### Paso 4. Generar la tabla consolidada
 
