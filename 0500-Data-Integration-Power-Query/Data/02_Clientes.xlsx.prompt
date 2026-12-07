@@ -1,0 +1,79 @@
+Necesito que completes el archivo Excel que tengo abierto para un laboratorio de capacitación corporativa sobre integración de datos con Microsoft Excel, Copilot y Power Query.
+
+## CONTEXTO
+
+El archivo representa una tabla de clientes de un banco ficticio de Bolivia.
+
+Todos los datos deben ser sintéticos. No utilices información personal real.
+
+## ESTRUCTURA
+
+Creá una hoja llamada **Clientes**.
+
+Generá exactamente **100 registros** en una tabla de Excel llamada **tblClientes**.
+
+Columnas:
+- ClientID
+- CustomerName
+- Segment
+- Region
+- CustomerSince
+
+## REGLAS DE GENERACIÓN
+
+### ClientID
+- Identificadores consecutivos desde C0001 hasta C0100.
+- Cada identificador debe ser único.
+- No puede haber valores vacíos.
+
+### CustomerName
+- Utilizá denominaciones genéricas como "Cliente 0001", "Cliente 0002", etc.
+- No utilices nombres de personas reales.
+
+### Segment
+Utilizá estas categorías:
+- Personas
+- Preferencial
+- Pyme
+- Empresas
+
+Introducí algunas inconsistencias intencionales:
+- Espacios adicionales.
+- Diferencias entre mayúsculas y minúsculas.
+- Variaciones de escritura que representen la misma categoría.
+
+Ejemplos:
+- "Personas", "PERSONAS", " personas ".
+- "Preferencial", "preferencial ".
+
+No inventes nuevas categorías.
+
+### Region
+Utilizá estas regiones:
+- Occidente
+- Oriente
+- Valles
+- Sur
+
+Introducí algunas inconsistencias intencionales de mayúsculas, minúsculas y espacios.
+
+No inventes nuevas regiones.
+
+### CustomerSince
+- Fechas entre 2015 y 2025.
+- Deben ser fechas reales de Excel.
+- No utilices texto para representar fechas.
+
+## IMPORTANTE
+
+- Trabajá directamente sobre el archivo abierto.
+- Todos los ClientID deben ser únicos.
+- No debe haber valores vacíos en ClientID.
+- Las categorías deben corresponder a las indicadas.
+- No agregues filas de totales ni subtotales.
+- No incluyas explicaciones dentro de la tabla.
+- Convertí el rango en una tabla real de Excel.
+- Asigná el nombre **tblClientes**.
+- Aplicá formatos adecuados a fechas y textos.
+- No modifiques otras hojas existentes.
+- No crees un archivo nuevo.
