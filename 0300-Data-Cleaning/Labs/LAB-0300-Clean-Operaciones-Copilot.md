@@ -60,6 +60,55 @@ Separá lo que se puede normalizar de lo que requiere revisión humana.
 
 **Comprobación:** contrastá los ejemplos de Copilot con las celdas originales. No des por válida una cantidad sin verificarla.
 
+* Posible Respuesta
+
+```
+Revisé las 800 filas de `tblOperaciones` (A2:A801) y no modifiqué ningún dato. Hay 5 grupos de problemas que se pueden normalizar y 8 registros que necesitan revisión humana.
+
+### Problemas por columna
+
+| Columna | Problema | Cantidad | Ejemplos |
+|---|---|---|---|
+| **OperationID** | ID duplicado (registro idéntico en todas las columnas) | 1 ID, 2 filas | `OP-0250` en las filas 251 y 801 |
+| **OperationDate** | Fecha almacenada como texto | 2 | Fila 226: `2025/04/01`. Fila 586: `31/09/2025` |
+| | Fecha fuera de 2025 | 0 | Las 798 fechas numéricas están dentro del año |
+| **ClientID** | Faltantes o con formato inválido | 0 | Los 100 valores distintos cumplen el patrón `C####` |
+| **ProductID** | Faltantes o con formato inválido | 0 | 8 valores distintos, de `P001` a `P008` |
+| **Branch** | Variantes de mayúsculas y minúsculas, y espacios | 196 de 800 | ` Sucre`, `sucre`, `SUCRE`, `LA PAZ`, `la paz`, `Cochabamba ` y `La Paz` (doble espacio) |
+| **OperationType** | Variantes de escritura | 2 | `transferencia` (1) y `PAGO` (1) |
+| **AmountBOB** | Importes guardados como texto | 3 | Fila 11: `BOB 1.448,21`. Fila 36: `N/A`. Fila 286: `-150.00` |
+| | Negativos numéricos | 0 | El único negativo es el texto de la fila 286 |
+| | Rango de los 797 importes numéricos | 66,64 a 41.950,28 | El máximo es atípico frente al resto, pero no es un error comprobable |
+| **Status** | Vacío | 50 | Filas 5 y 801 |
+| | Desconocido | 1 | `Desconocido` |
+| | Diferencia de mayúsculas | 1 | `completada` |
+| **Channel** | Diferencia de mayúsculas | 1 | `digital` |
+
+Las sucursales canónicas son Santa Cruz, La Paz, Cochabamba, Sucre y Tarija. Suman 604 filas, y las otras 196 son variantes.
+
+### Qué se puede normalizar
+
+- **Branch:** `ESPACIOS` más `NOMPROPIO`, con colapso de espacios dobles. Cubre las 196 filas y no hay ambigüedad.
+- **OperationType:** `transferencia` pasa a `Transferencia` y `PAGO` a `Pago`.
+- **Channel:** `digital` pasa a `Digital`.
+- **Status:** `completada` pasa a `Completada`.
+- **OperationDate (fila 226):** `2025/04/01` tiene formato año/mes/día y se convierte a una fecha real. Conviene confirmarla contra las fechas de las operaciones vecinas.
+- **AmountBOB (fila 11):** `BOB 1.448,21` se convierte a 1448,21. Es un formato regional sin ambigüedad.
+
+### Qué requiere revisión humana
+
+- **OperationID `OP-0250` duplicado:** las dos filas son idénticas, por lo que probablemente se pueda eliminar la fila 801. Un humano debe confirmarlo, porque también rompe la secuencia: la fila 801 queda fuera de orden después de `OP-0799`.
+- **Fecha `31/09/2025` (fila 586):** septiembre no tiene día 31, así que la fecha no existe. Hay que determinar la fecha real con la fuente original.
+- **Importe `N/A` (fila 36):** no hay valor que recuperar.
+- **Importe `-150.00` (fila 286):** el signo negativo es sospechoso en una columna sin otros negativos. Hay que confirmar si es un error de signo o una reversión.
+- **Status vacío (50 filas):** no se puede inferir el estado. Hay que decidir entre una etiqueta como "Sin estado" o consultar el origen. Se puede orientar con la columna OperationType, pero no es una regla segura.
+- **Status `Desconocido` (1 fila):** equivale a un valor no informado. Hay que decidir si se trata igual que los vacíos.
+
+Cuando quieras, aplico las normalizaciones directamente. Las filas que requieren revisión las dejaría marcadas, no corregidas.
+```
+
+---
+
 ## Parte 3. Reglas de limpieza (3 min)
 
 Antes de ejecutar, acordamos:
