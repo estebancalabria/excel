@@ -181,11 +181,13 @@ En lugar de filtrar manualmente la tabla y contar los registros, vamos a pedirle
 
 ### Prompt
 
+```
 Genera una fórmula de Excel que cuente cuántas operaciones de la tabla tblAnalisisOperaciones tienen el estado "Pendiente".
 
 Utiliza la columna Status.
 
 Explica qué función utilizaste y cómo funciona.
+```
 
 ### Resultado esperado
 
@@ -211,6 +213,7 @@ Ahora queremos conocer el importe total de las operaciones completadas.
 
 ### Prompt
 
+```
 Genera una fórmula que calcule el importe total de las operaciones cuyo Status sea "Completada".
 
 Utiliza la columna AmountBOB de tblAnalisisOperaciones.
@@ -218,6 +221,7 @@ Utiliza la columna AmountBOB de tblAnalisisOperaciones.
 No incluyas operaciones pendientes, rechazadas, revertidas ni estados sin informar.
 
 Explica la fórmula generada.
+```
 
 ### Resultado esperado
 
@@ -256,6 +260,7 @@ Para responderla necesitamos combinar dos condiciones:
 
 ### Prompt
 
+```
 Genera una fórmula de Excel que calcule el importe total de las operaciones completadas en la sucursal "La Paz".
 
 Utiliza la tabla tblAnalisisOperaciones.
@@ -268,6 +273,7 @@ Considera las siguientes condiciones:
 Suma los valores de AmountBOB que cumplan ambas condiciones.
 
 Explica cómo funciona la fórmula.
+```
 
 ### Resultado esperado
 
@@ -304,6 +310,7 @@ Para ello, necesitamos identificar el mes correspondiente a cada operación.
 
 ### Prompt
 
+```
 Crea una nueva columna llamada MesOperacion en tblAnalisisOperaciones.
 
 Utiliza OperationDate para obtener el número de mes correspondiente a cada operación.
@@ -311,6 +318,7 @@ Utiliza OperationDate para obtener el número de mes correspondiente a cada oper
 El resultado debe ser un número entre 1 y 12.
 
 Genera una fórmula de Excel utilizando referencias estructuradas y explica cómo funciona.
+``
 
 ### Resultado esperado
 
@@ -341,6 +349,7 @@ Ahora queremos clasificar las operaciones según el trimestre del año.
 
 ### Prompt
 
+```
 Crea una nueva columna llamada Trimestre en tblAnalisisOperaciones.
 
 Calcula el trimestre correspondiente a cada OperationDate.
@@ -350,6 +359,7 @@ El resultado debe mostrarse como:
 T1, T2, T3 o T4.
 
 Utiliza una fórmula de Excel y explica cómo obtiene el trimestre a partir de la fecha.
+```
 
 ### Resultado esperado
 
@@ -398,6 +408,7 @@ Estos colores son únicamente una convención visual del laboratorio.
 
 ### Prompt
 
+```
 Aplica formato condicional a las filas de tblAnalisisOperaciones según la columna Status.
 
 Utiliza:
@@ -409,6 +420,8 @@ Utiliza:
 No modifiques los valores de las celdas.
 
 Aplica el formato únicamente a los registros que cumplan estas condiciones.
+```
+
 
 ### Validación
 
@@ -435,6 +448,7 @@ Seleccioná una fórmula generada durante el laboratorio.
 
 ### Prompt
 
+```
 Explica paso a paso esta fórmula de Excel.
 
 Identifica:
@@ -445,6 +459,7 @@ Identifica:
 - El resultado esperado.
 
 Explica también qué errores podrían afectar su funcionamiento.
+```
 
 ### Verificación
 
@@ -479,27 +494,6 @@ Elegí al menos uno de los indicadores y comprobalo mediante un procedimiento in
 > Una fórmula puede ser sintácticamente correcta y producir un resultado incorrecto si utiliza condiciones o referencias equivocadas.
 
 ---
-
-# Parte 8. Guardar el trabajo
-
-## Paso 12. Guardar el archivo
-
-Guardá los cambios en:
-
-`05_Formulas_Copilot.xlsx`
-
-Verificá que el libro contenga:
-
-- La tabla de operaciones integradas.
-- La tabla `tblAnalisisOperaciones`.
-- Las columnas calculadas.
-- Los indicadores generados.
-- El formato condicional aplicado.
-
-Conservá el libro para utilizar los datos y los indicadores en los próximos laboratorios.
-
----
-
 # Ejercicios adicionales
 
 Los siguientes ejercicios permiten continuar explorando las capacidades de Copilot.
