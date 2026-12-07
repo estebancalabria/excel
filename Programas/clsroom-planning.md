@@ -86,8 +86,3 @@
 
 ---
 
-## Recordatorios para el instructor
-
-- **Es un curso de IA:** primero expresar el objetivo a Copilot; mostrar menús solo para dar contexto o inspeccionar resultados.
-- **Metodología transversal:** aprovechar tiempos de procesamiento de Copilot para explicar contexto, instrucciones, iteración y validación, sin distraer durante pasos que requieren atención.
-- **No convertirlo en un curso de Power Query:** aprovechar el laboratorio ya probado y preservar tiempo para fórmulas, 
