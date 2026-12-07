@@ -1,13 +1,15 @@
-# Key Concepts | Trabajando con Excel y Copilot
+# Key Concepts 
 
-## 1. Excel sigue siendo fundamental
+## Intro
+
+### 1. Excel sigue siendo fundamental
 
 > **"La inteligencia artificial no viene a reemplazar Excel. Viene a transformar nuestra manera de utilizarlo."**
 
 - No se trata de aprender menos Excel. Se trata de poder hacer mucho más con Excel.
 - Conocer sus capacidades permite pedir mejores soluciones y evaluar los resultados.
 
-## 2. El cambio de paradigma: de procedimientos a objetivos
+### 2. El cambio de paradigma: de procedimientos a objetivos
 
 > **"Durante décadas aprendimos a hablar el idioma de las computadoras. Ahora las computadoras están aprendiendo a hablar nuestro idioma."**
 
@@ -15,14 +17,14 @@
 - De ejecutar procedimientos a dirigir y supervisar soluciones.
 - La transformación ya comenzó: el Work Trend Index 2024 de Microsoft y LinkedIn encontró que el **75 % de los trabajadores del conocimiento encuestados utilizaba IA en su trabajo**.
 
-## 3. El conocimiento sigue siendo una ventaja
+### 3. El conocimiento sigue siendo una ventaja
 
 > **"La IA puede ayudarnos a construir soluciones, pero necesitamos conocimiento para saber qué pedirle y criterio para evaluar lo que obtenemos."**
 
 - Conocer Excel, sus herramientas y las posibilidades de análisis sigue siendo fundamental.
 - El valor del analista está en saber qué preguntar, cómo interpretar y qué validar.
 
-## 4. El contexto es fundamental
+### 4. El contexto es fundamental
 
 > **"La calidad de una respuesta depende, en gran medida, de nuestra capacidad para explicar el problema y proporcionar el contexto adecuado."**
 
@@ -30,7 +32,7 @@
 - **RAG:** utilizar información recuperada para fundamentar respuestas.
 - No todo uso de Copilot en Excel es técnicamente RAG.
 
-## 5. De productividad a nuevas capacidades
+### 5. De productividad a nuevas capacidades
 
 > **"El verdadero potencial de la IA no está solamente en hacer más rápido lo que ya hacemos, sino en poder hacer cosas que antes no podíamos."**
 
@@ -38,7 +40,7 @@
 - De manipular información a investigar problemas y tomar decisiones.
 - **Self-Service Analytics:** mayor autonomía para trabajar con datos.
 
-## 6. De una respuesta a un proceso
+### 6. De una respuesta a un proceso
 
 > **"El objetivo no es solamente resolver una tarea. Es construir una manera de trabajar que podamos repetir y mejorar."**
 
@@ -46,7 +48,7 @@
 - Integrar, transformar y actualizar datos sin repetir tareas manuales.
 - **Power Query:** consultas, transformaciones y actualización de información.
 
-## 7. La confianza y la validación
+### 7. La confianza y la validación
 
 > **"La IA puede producir resultados convincentes sin que necesariamente sean correctos."**
 
@@ -56,7 +58,7 @@
 - Comprender las transformaciones realizadas.
 - **El criterio profesional no se delega.**
 
-## 8. Los datos y la responsabilidad
+### 8. Los datos y la responsabilidad
 
 > **"La capacidad de trabajar con información también implica la responsabilidad de protegerla."**
 
@@ -65,10 +67,12 @@
 - Uso de entornos de IA autorizados.
 - Protección de la información de los clientes.
 
-## 9. La adopción de IA como ventaja competitiva
+### 9. La adopción de IA como ventaja competitiva
 
 > **"La ventaja competitiva no está simplemente en tener acceso a la inteligencia artificial. Está en aprender a incorporarla a nuestra manera de trabajar."**
 
 - No alcanza con disponer de las herramientas: hay que transformar los procesos.
 - En el Work Trend Index 2024, el **79 % de los líderes encuestados consideraba fundamental adoptar IA para mantener la competitividad**.
 - El desafío es pasar de experimentar con IA a incorporarla al trabajo cotidiano.
+
+---
