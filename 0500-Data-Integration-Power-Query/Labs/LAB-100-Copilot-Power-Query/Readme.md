@@ -269,6 +269,9 @@ Si Copilot solicita seleccionar archivos, elegí los tres libros de la carpeta d
 
 Revisá el plan propuesto antes de permitir que continúe.
 
+> [!NOTE]
+> Nota: La posibilidad de actualizar automáticamente los datos desde los archivos originales depende de cómo Copilot resuelva la conexión. Si utiliza tablas intermedias dentro del libro de destino, será necesario actualizar esas tablas para reflejar los cambios de los archivos originales.
+
 ### Paso 3. Solicitar la limpieza de los datos
 
 Los archivos de práctica contienen algunas inconsistencias intencionales.
@@ -403,7 +406,7 @@ Investigar el comportamiento de los clientes, los segmentos, los productos y los
 
 Construir una vista consolidada que permita explorar la información utilizando filtros y segmentaciones.
 
-## 10. Reflexión final
+## 9. Reflexión final
 
 En este ejercicio resolvimos un problema que tradicionalmente requería conocer y ejecutar diferentes operaciones de Excel y Power Query.
 
