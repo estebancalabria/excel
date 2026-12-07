@@ -30,6 +30,7 @@ Utilizar Copilot para identificar y corregir inconsistencias, mejorando la calid
 - Corregir y transformar datos utilizando Copilot.
 - Aplicar criterios de calidad y controles operativos.
 - Validar la consistencia de los datos procesados.
+- Introducción a Skills: reutilización de instrucciones y reglas de limpieza de datos con Copilot.
 
 ### **4. Integración de datos con Copilot y Power Query**
 
